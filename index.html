@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kakwanga Islamic Relief - Community-Based Charity Organization</title>
+    <meta name="description" content="Kakwanga Islamic Relief is a grassroots charity organization in Eastern Uganda providing humanitarian aid through Islamic principles of compassion and service.">
+    <meta name="keywords" content="Islamic Relief, Charity, Uganda, Zakat, Sadaqah, Humanitarian Aid, Orphans, Education, Healthcare">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <img src="assets/images/logo.png" alt="Kakwanga Islamic Relief Logo" class="logo">
+                    <div class="brand-text">
+                        <h1>Kakwanga Islamic Relief</h1>
+                        <p>Community-Based Charity Organization</p>
+                    </div>
+                </div>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="programs.html">Programs <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="programs.html#islamic-charity">Islamic Charity</a></li>
+                            <li><a href="programs.html#education">Education</a></li>
+                            <li><a href="programs.html#healthcare">Healthcare</a></li>
+                            <li><a href="programs.html#empowerment">Empowerment</a></li>
+                            <li><a href="programs.html#security">Water & Food Security</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="donate.html" class="donate-link">Donate</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="partnerships.html">Partnerships</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('assets/images/hero/ramadan-feeding.jpg')">
+                <div class="slide-content">
+                    <h2>Ramadan Feeding Programs</h2>
+                    <p>Providing nutritious meals to families in need during the holy month</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('assets/images/hero/mosque-construction.jpg')">
+                <div class="slide-content">
+                    <h2>Building Places of Worship</h2>
+                    <p>Constructing mosques and community centers for spiritual growth</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('assets/images/hero/water-project.jpg')">
+                <div class="slide-content">
+                    <h2>Clean Water Access</h2>
+                    <p>Drilling boreholes and wells for sustainable water solutions</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-text">
+                    <h1>Compassion in Action</h1>
+                    <p class="hero-subtitle">Rooted in Islamic principles, we serve humanity with dignity and hope in Eastern Uganda</p>
+                    <div class="hero-buttons">
+                        <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                        <a href="about.html" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slider-nav">
+            <button class="prev-btn" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-btn" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="container">
+            <div class="mission-content">
+                <div class="mission-text">
+                    <h2>Our Mission</h2>
+                    <p>To provide humanitarian aid and development support rooted in Islamic principles, fostering hope, equity, and resilience among underserved communities in Eastern Uganda.</p>
+                    <div class="mission-stats">
+                        <div class="stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Families Served</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Water Projects</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">8</div>
+                            <div class="stat-label">Years of Service</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mission-image">
+                    <img src="assets/images/mission-image.jpg" alt="Community gathering">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Campaigns -->
+    <section class="campaigns">
+        <div class="container">
+            <h2 class="section-title">Current Campaigns</h2>
+            <div class="campaigns-grid">
+                <div class="campaign-card urgent">
+                    <div class="campaign-image">
+                        <img src="assets/images/campaigns/emergency-relief.jpg" alt="Emergency Relief">
+                        <div class="urgent-badge">Urgent</div>
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Emergency Food Relief</h3>
+                        <p>Providing immediate food assistance to drought-affected families in Baudaka District.</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 65%"></div>
+                        </div>
+                        <div class="campaign-stats">
+                            <span>65% funded</span>
+                            <span>$12,000 raised</span>
+                        </div>
+                        <a href="donate.html?campaign=emergency" class="btn btn-primary">Donate Now</a>
+                    </div>
+                </div>
+                
+                <div class="campaign-card">
+                    <div class="campaign-image">
+                        <img src="assets/images/campaigns/water-well.jpg" alt="Water Well Project">
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Kameruka Water Well</h3>
+                        <p>Drilling a new borehole to serve 200+ families with clean, safe drinking water.</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 40%"></div>
+                        </div>
+                        <div class="campaign-stats">
+                            <span>40% funded</span>
+                            <span>$8,000 raised</span>
+                        </div>
+                        <a href="donate.html?campaign=water" class="btn btn-primary">Donate Now</a>
+                    </div>
+                </div>
+                
+                <div class="campaign-card">
+                    <div class="campaign-image">
+                        <img src="assets/images/campaigns/orphan-support.jpg" alt="Orphan Support">
+                    </div>
+                    <div class="campaign-content">
+                        <h3>Orphan Education Fund</h3>
+                        <p>Providing school fees and supplies for orphaned children in our community.</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                        <div class="campaign-stats">
+                            <span>80% funded</span>
+                            <span>$16,000 raised</span>
+                        </div>
+                        <a href="donate.html?campaign=orphan" class="btn btn-primary">Donate Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions">
+        <div class="container">
+            <h2 class="section-title">How You Can Help</h2>
+            <div class="actions-grid">
+                <div class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Donate</h3>
+                    <p>Support our programs through Zakat, Sadaqah, or general donations</p>
+                    <a href="donate.html" class="btn btn-outline">Give Now</a>
+                </div>
+                
+                <div class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Volunteer</h3>
+                    <p>Join our team of dedicated volunteers making a difference</p>
+                    <a href="volunteer.html" class="btn btn-outline">Get Involved</a>
+                </div>
+                
+                <div class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Share</h3>
+                    <p>Spread awareness about our mission and impact</p>
+                    <a href="#" class="btn btn-outline" onclick="shareWebsite()">Share</a>
+                </div>
+                
+                <div class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Partner</h3>
+                    <p>Collaborate with us to amplify our collective impact</p>
+                    <a href="partnerships.html" class="btn btn-outline">Partner With Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Voices of Impact</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <p>"Kakwanga Islamic Relief changed our lives. When our family had nothing, they provided food, clean water, and hope. May Allah bless them abundantly."</p>
+                        <div class="testimonial-author">
+                            <img src="assets/images/testimonials/beneficiary1.jpg" alt="Amina Hassan">
+                            <div class="author-info">
+                                <h4>Amina Hassan</h4>
+                                <span>Beneficiary, Kameruka Village</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Volunteering with this organization has been incredibly rewarding. Seeing the direct impact of our work in the community keeps me motivated."</p>
+                        <div class="testimonial-author">
+                            <img src="assets/images/testimonials/volunteer1.jpg" alt="Ahmed Ibrahim">
+                            <div class="author-info">
+                                <h4>Ahmed Ibrahim</h4>
+                                <span>Volunteer Coordinator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"The transparency and dedication of Kakwanga Islamic Relief gives me confidence that my donations are making a real difference."</p>
+                        <div class="testimonial-author">
+                            <img src="assets/images/testimonials/donor1.jpg" alt="Fatima Al-Zahra">
+                            <div class="author-info">
+                                <h4>Fatima Al-Zahra</h4>
+                                <span>Regular Donor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Stay Connected</h2>
+                    <p>Get updates on our programs, impact stories, and ways to help</p>
+                </div>
+                <form class="newsletter-form" action="subscribe.php" method="POST">
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Kakwanga Islamic Relief">
+                        <h3>Kakwanga Islamic Relief</h3>
+                    </div>
+                    <p>A grassroots charity organization serving Eastern Uganda through Islamic principles of compassion and justice.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="programs.html#islamic-charity">Islamic Charity</a></li>
+                        <li><a href="programs.html#education">Education</a></li>
+                        <li><a href="programs.html#healthcare">Healthcare</a></li>
+                        <li><a href="programs.html#empowerment">Empowerment</a></li>
+                        <li><a href="programs.html#security">Water & Food Security</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Kameruka, Baudaka District<br>Eastern Uganda</p>
+                        <p><i class="fas fa-envelope"></i> kakwangaislamicrelief@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> +256 700 922175</p>
+                        <p><i class="fas fa-certificate"></i> Registration: KAM/SC/CBS/159</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Kakwanga Islamic Relief. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="transparency.html">Transparency</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/slider.js"></script>
+</body>
+</html>
